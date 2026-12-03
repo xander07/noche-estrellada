@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4 de 5 — Un pedacito de nosotros</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <canvas id="starfield" class="starfield-canvas" aria-hidden="true"></canvas>
+
+  <header class="hero">
+    <div class="hero-backdrop">
+      <img src="img/portada.jpeg" alt="Nosotros" class="hero-image">
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content reveal">
+      <span class="badge">Día 4 de 5</span>
+      <h1 class="hero-title">Un pedacito de nosotros</h1>
+      <p class="hero-subtitle">
+        Porque desde que llegaste, me gusta mucho más la persona que estoy aprendiendo a ser.
+      </p>
+      <a href="#linea-tiempo" class="btn-scroll">Comenzar el recorrido</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sección 1: Línea de tiempo -->
+    <section id="linea-tiempo" class="section container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Nuestros recuerdos</span>
+        <h2 class="section-title">Pequeños momentos que lo cambiaron todo</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-card reveal">
+          <div class="timeline-media">
+            <img src="img/recuerdo-1.jpeg" alt="Recuerdo 1" class="timeline-img" loading="lazy">
+          </div>
+          <div class="timeline-body">
+            <span class="timeline-date">25 de Julio · La 70</span>
+            <h3 class="timeline-heading">El comienzo de algo distinto</h3>
+            <p class="timeline-text">
+              Apenas era nuestra segunda salida y ya teníamos una foto capaz de resumir lo que somos. 
+              Me encanta volver a verla porque esa risa espontánea deja ver lo que ambos empezábamos a sospechar: 
+              que la complicidad entre los dos no iba a necesitar tiempo, solo coincidir.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-card reveal">
+          <div class="timeline-media">
+            <img src="img/recuerdo-2.jpeg" alt="Recuerdo 2" class="timeline-img" loading="lazy">
+          </div>
+          <div class="timeline-body">
+            <span class="timeline-date">18 de Septiembre · Luna del Viento</span>
+            <h3 class="timeline-heading">Cuando el tiempo se detuvo</h3>
+            <p class="timeline-text">
+              Ese día en Luna del Viento el mundo se quedó en pausa. Celebrábamos Amor y Amistad, 
+              pero en realidad estábamos celebrando el instante en que ambos decidimos darnos una oportunidad. 
+              Todavía guardo la carta que me diste como el mejor recuerdo de cuando empezamos a ser "nosotros".
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-card reveal">
+          <div class="timeline-media">
+            <img src="img/recuerdo-3.jpeg" alt="Recuerdo 3" class="timeline-img" loading="lazy">
+          </div>
+          <div class="timeline-body">
+            <span class="timeline-date">3 de Octubre · Casa</span>
+            <h3 class="timeline-heading">Mi lugar seguro</h3>
+            <p class="timeline-text">
+              Una foto espontánea que terminó convirtiéndose en una de mis favoritas porque guarda nuestra versión más real y tierna. 
+              Mirándonos así, abrazados y muertos de la risa, como si afuera no existiera nada más. 
+              La llevo siempre de fondo en nuestro chat para recordar, incluso en los días pesados, cómo se siente llegar a casa.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-card reveal">
+          <div class="timeline-media">
+            <img src="img/recuerdo-4.jpeg" alt="Nuestro primer viaje juntos" class="timeline-img" loading="lazy">
+          </div>
+          <div class="timeline-body">
+            <span class="timeline-date">2 de Noviembre · Ruta Lechera</span>
+            <h3 class="timeline-heading">Nuestro primer viaje juntos</h3>
+            <p class="timeline-text">
+              Salir de la rutina contigo fue descubrir una versión aún más bonita de lo que somos. 
+              Entre paisajes, caminos nuevos y risas compartidas, entendí que no importa el destino si soy yo quien va de tu mano. 
+              Nuestro primer viaje juntos fue la prueba perfecta de que quiero seguir recorriendo el mundo a tu lado.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-card reveal">
+          <div class="timeline-media">
+            <img src="img/recuerdo-5.jpeg" alt="Recuerdo 5" class="timeline-img" loading="lazy">
+          </div>
+          <div class="timeline-body">
+            <span class="timeline-date">19 de noviembre · Burgots</span>
+            <h3 class="timeline-heading">Lo mejor que está por venir</h3>
+            <p class="timeline-text">
+              Un plan sencillo, unas hamburguesas y otra foto espontánea en la que se nos nota la felicidad sin esfuerzo. 
+              Esta imagen resume exactamente cómo me siento hoy contigo: pleno, tranquilo y con motivos de sobra para sonreír. 
+              Me encanta saber que esta es la versión de nosotros que quiero seguir construyendo todos los días, 
+              porque aún con todo lo bonito que ya hemos vivido, lo mejor de nuestra historia todavía está por escribirse.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sección 2: Tarjetas interactivas -->
+    <section id="aprendizajes" class="section container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Toca cada estrella</span>
+        <h2 class="section-title">Lo que aprendí contigo</h2>
+      </div>
+
+      <div class="flip-grid">
+        <button type="button" class="flip-card reveal" aria-pressed="false">
+          <span class="flip-card-inner">
+            <span class="flip-card-front">
+              <span class="card-symbol">✦</span>
+              <span class="card-number">01</span>
+              <span class="card-hint">Toca para descubrir</span>
+            </span>
+            <span class="flip-card-back">
+              <span class="card-quote">
+                Que el amor sano también puede sentirse intenso, emocionar y hacerte extrañar sin que tenga que doler.
+              </span>
+            </span>
+          </span>
+        </button>
+
+        <button type="button" class="flip-card reveal" aria-pressed="false">
+          <span class="flip-card-inner">
+            <span class="flip-card-front">
+              <span class="card-symbol">☾</span>
+              <span class="card-number">02</span>
+              <span class="card-hint">Toca para descubrir</span>
+            </span>
+            <span class="flip-card-back">
+              <span class="card-quote">
+                Que puedo ser yo, completamente yo, sin hacerme más pequeño para caber, y aun así ser profundamente amado.
+              </span>
+            </span>
+          </span>
+        </button>
+
+        <button type="button" class="flip-card reveal" aria-pressed="false">
+          <span class="flip-card-inner">
+            <span class="flip-card-front">
+              <span class="card-symbol">✧</span>
+              <span class="card-number">03</span>
+              <span class="card-hint">Toca para descubrir</span>
+            </span>
+            <span class="flip-card-back">
+              <span class="card-quote">
+                Que me cuidan mientras cuido, me escuchan mientras escucho y me eligen mientras elijo.
+              </span>
+            </span>
+          </span>
+        </button>
+
+        <button type="button" class="flip-card reveal" aria-pressed="false">
+          <span class="flip-card-inner">
+            <span class="flip-card-front">
+              <span class="card-symbol">★</span>
+              <span class="card-number">04</span>
+              <span class="card-hint">Toca para descubrir</span>
+            </span>
+            <span class="flip-card-back">
+              <span class="card-quote">
+                Que vivir también puede tratarse de disfrutar y no solamente de resistir un día más.
+              </span>
+            </span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Sección 3: La carta -->
+    <section id="carta" class="section container">
+      <article class="letter-box reveal">
+        <span class="section-eyebrow">Para ti, Kris</span>
+        <h2 class="section-title">Lo que construimos sin darnos cuenta...</h2>
+
+        <div class="letter-content">
+          <p>
+            Quise regalarte este pequeño rincón en internet porque a veces siento que los días pasan demasiado rápido y no quiero que 
+            ninguno de nuestros momentos se pierda en la rutina. Mirar atrás y ver todo lo que hemos compartido en este tiempo me confirma 
+            que lo nuestro no fue casualidad, sino la mejor coincidencia que me pudo pasar.
+          </p>
+          <p>
+            Me encanta la forma tan natural en la que te volviste parte de mis días. 
+            Contigo descubrí que la felicidad no necesita grandes escenarios ni planes perfectos; 
+            a veces está en una risa que nos agarra desprevenidos, en una conversación larga sin mirar el reloj o en el simple alivio de 
+            abrazarte cuando el día estuvo pesado. Tienes esa magia silenciosa de volver extraordinario hasta lo más cotidiano.
+          </p>
+          <p>
+            Si esta semana he querido llenarte de pequeños detalles, es solo porque quiero que tengas siempre presente lo mucho que 
+            te valoro y lo feliz que me hace coincidir contigo. No solo me enamora quién eres cuando sonríes, sino la paz que me das, 
+            la complicidad que tenemos y las ganas inmensas que me despiertas de seguir sumando historias a tu lado.
+          </p>
+          <p>
+            Gracias por abrirme tu corazón, por elegirme y por dejarme entrar en tu vida. Guardo cada uno de estos recuerdos como un tesoro, 
+            pero lo que más me emociona no es solo lo que ya vivimos, sino todo lo que todavía nos falta por descubrir juntos.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Sección 4: Cuenta regresiva -->
+    <section id="cuenta-regresiva" class="section container">
+      <div class="countdown-box reveal">
+        <span class="section-eyebrow">Domingo 6 de diciembre</span>
+        <h2 class="section-title">Falta muy poco para nuestra noche</h2>
+
+        <div class="countdown-grid" id="countdown-display">
+          <div class="countdown-item">
+            <span class="countdown-value" id="days">00</span>
+            <span class="countdown-label">Días</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value" id="hours">00</span>
+            <span class="countdown-label">Horas</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value" id="minutes">00</span>
+            <span class="countdown-label">Minutos</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value" id="seconds">00</span>
+            <span class="countdown-label">Segundos</span>
+          </div>
+        </div>
+
+        <p class="countdown-note">
+          Esto es solo el día 4... guarda espacio para mañana.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-text">Hecho pensando en ti</p>
+    <button type="button" id="easter-egg-btn" class="easter-egg-btn" aria-label="Mensaje secreto">
+      ✦
+    </button>
+  </footer>
+
+  <!-- Modal secreto -->
+  <div id="secret-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal aria-label="Cerrar">&times;</button>
+      <span class="modal-icon">☾</span>
+      <h3 id="modal-title" class="modal-title">Encontraste la estrella escondida</h3>
+      <p class="modal-message">
+        Vale oficial por un abrazo gigante y sin soltarte apenas nos veamos hoy. Prepárate, que lo mejor de esta semana apenas está por llegar.
+      </p>
+    </div>
+  </div>
+
+  <!-- Reproductor flotante de música -->
+  <aside class="music-player" id="music-player" aria-label="Reproductor de música">
+    <button type="button" id="music-toggle" class="music-toggle" aria-pressed="false" disabled>
+      <span class="music-icon" aria-hidden="true">♪</span>
+      <span class="music-bars" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+      <span class="music-label" id="music-label">Cargando música...</span>
+    </button>
+    <div id="yt-player-frame" class="yt-hidden-frame" aria-hidden="true"></div>
+  </aside>
+  
+  <script src="js/main.js"></script>
+</body>
+</html>
